@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}<div class="card"><h2>अपनी फाइल भेजें</h2><form method="post" enctype="multipart/form-data">
+<label>ग्राहक का नाम</label><input name="customer" placeholder="नाम">
+<label>मोबाइल नंबर (वैकल्पिक)</label><input name="phone" inputmode="numeric" placeholder="मोबाइल नंबर">
+<label>PDF / फोटो चुनें (अधिकतम 20 MB)</label><input type="file" name="document" accept=".pdf,.png,.jpg,.jpeg" required>
+<div class="row"><div><label>पेपर</label><select name="paper"><option>A4</option><option>Photo</option></select></div><div><label>प्रिंट</label><select name="mode"><option>B&W</option><option>Colour</option></select></div><div><label>Copies</label><input type="number" name="copies" min="1" max="20" value="1"></div></div>
+<p class="small">अभी भुगतान ऑनलाइन नहीं लिया जाता। काउंटर पर शुल्क जमा करें।</p><button type="submit">फाइल सबमिट करें</button></form></div>{% endblock %}

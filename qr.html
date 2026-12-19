@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="card"><h2>आपका Customer QR Code</h2><p>ग्राहक और कंप्यूटर एक ही Wi-Fi नेटवर्क पर होने चाहिए।</p><img class="qr" src="/static_qr.png" alt="QR Code"><p><b>{{url}}</b></p><p>इस पेज को प्रिंट करके काउंटर पर लगाएँ।</p><button onclick="window.print()">QR प्रिंट करें</button></div>{% endblock %}
